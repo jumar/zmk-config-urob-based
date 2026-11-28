@@ -1,0 +1,7 @@
+file_format: "1"
+id: monocle
+name: Monocle
+type: shield
+requires: [seeeduino_xiao_ble]
+features:
+  - keys

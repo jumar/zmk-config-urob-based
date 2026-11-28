@@ -1,0 +1,6 @@
+if SHIELD_MONOCLE
+
+config ZMK_KEYBOARD_NAME
+    default "Monocle"
+
+endif
